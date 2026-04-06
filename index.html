@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Waseem Ads Watching Earning Platform</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<!-- HOME -->
+<section id="home" class="home-bg">
+  <h1>Waseem Ads Watching Earning Platform</h1>
+  <div class="home-cards">
+    <div class="card">
+      <img src="home1.jpg" alt="Ads Watching">
+      <h3>Watch Ads</h3>
+      <p>Simple platform to watch ads and earn rewards easily.</p>
+    </div>
+    <div class="card">
+      <img src="home2.jpg" alt="Earning">
+      <h3>Earning</h3>
+      <p>Track your earnings in real-time and maximize rewards.</p>
+    </div>
+    <div class="card">
+      <img src="home3.jpg" alt="Withdraw">
+      <h3>Withdraw</h3>
+      <p>Withdraw your money securely through WhatsApp contact.</p>
+    </div>
+  </div>
+</section>
+
+<!-- DEPOSIT PLANS -->
+<section id="plans" class="deposit-bg">
+  <h2>Deposit Plans</h2>
+  <div class="plans-container">
+    <div class="plan-card" onclick="selectPlan(5)">$5</div>
+    <div class="plan-card" onclick="selectPlan(10)">$10</div>
+    <div class="plan-card" onclick="selectPlan(15)">$15</div>
+    <div class="plan-card" onclick="selectPlan(18)">$18</div>
+    <div class="plan-card" onclick="selectPlan(20)">$20</div>
+  </div>
+
+  <h3>Deposit Account</h3>
+  <img src="account.jpg" width="150" alt="Bank Account">
+  <p>Send payment to this account: <strong>1234567890</strong></p>
+  <input type="file" id="screenshot">
+  <br><br>
+  <button onclick="submitDeposit()">Submit Screenshot</button>
+</section>
+
+<!-- WATCH ADS -->
+<section id="ads" class="ads-bg">
+  <h2>Watch Ads</h2>
+  <button onclick="watchAd('ad1.html')">Watch Ad 1</button>
+  <button onclick="watchAd('ad2.html')">Watch Ad 2</button>
+  <button onclick="watchAd('ad3.html')">Watch Ad 3</button>
+</section>
+
+<!-- DASHBOARD -->
+<section id="dashboard" class="dashboard-bg">
+  <h2>Your Earnings</h2>
+  <h3>$<span id="earn">0</span></h3>
+  <button onclick="withdraw()">Withdraw</button>
+</section>
+
+<script src="script.js"></script>
+</body>
+</html>
